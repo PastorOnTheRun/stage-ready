@@ -108,6 +108,45 @@
           ]
         }
       }
+    },
+    {
+      // The King Is Here (Week 1) · The Hype vs. The Hope · Luke 2:11 CSB · approved by Jake via Janine on Dec 3
+      sunday: "2026-12-06",
+      moments: {
+        opening: {
+          title: "Opening Charge",
+          passage: "Luke 2:11",
+          setup: "Welcome students and help them turn their attention to God before worship begins.",
+          beats: [
+            ["Welcome", "This week we talked about The Hype vs. The Hope. It is easy to get caught up in the hype of Christmas. The true meaning is lasting hope, because a Savior has come."],
+            ["Scripture", "Luke 2:11 says, \"Today in the city of David a Savior was born for you, who is the Messiah, the Lord.\""],
+            ["Invitation", "That hope is for you."],
+            ["Transition", "As we worship, let's give our praise to Jesus, the Messiah, the Lord."]
+          ]
+        },
+        worship: {
+          title: "Worship Lean-In",
+          passage: "Luke 2:11",
+          setup: "Build on the opening charge and give the room one clear invitation to respond to Jesus in worship.",
+          beats: [
+            ["Name the moment", "That verse is not just a Christmas line."],
+            ["Scripture", "A Savior was born for you. So this is our response."],
+            ["Physical response", "If you are able, would you stand with us. Lift your voices, and if you want to, lift your hands."],
+            ["Transition", "Let's not worship the hype of the season. Let's worship the hope we have in Jesus, and sing to the One who came for us."]
+          ]
+        },
+        dismissal: {
+          title: "Dismissal from Worship",
+          passage: "Luke 2:11",
+          setup: "Close the worship set and set the stage for what's next.",
+          beats: [
+            ["Land it", "We've lifted our voices to the Savior who was born for us."],
+            ["Scripture", "Hold onto that hope as we keep going this morning."],
+            ["Set the stage", "The hype around Christmas will fade, but Jesus does not."],
+            ["Transition", "As we move into the next part of our time, stay with us, stay present, and let's keep our hearts fixed on Him."]
+          ]
+        }
+      }
     }
   ];
 
