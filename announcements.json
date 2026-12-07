@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "December 3, 2026",
+  "updatedAt": "December 7, 2026",
   "prompts": [
     {
       "title": "Upcoming at Family Church Students",
@@ -25,11 +25,31 @@
           "service": "wed"
         },
         {
+          "name": "Student Christmas Party",
+          "when": "Wednesday, December 16, 2026 · 6:00–9:00 PM",
+          "where": "Family Church Students · Windermere",
+          "detail": "The Student Christmas Party takes the place of our regular Wednesday midweek that night.",
+          "action": "Save Wednesday, December 16.",
+          "endDate": "2026-12-16",
+          "campus": "windermere",
+          "service": "sun"
+        },
+        {
           "name": "Wednesday Nights at Lakeside",
           "when": "Every Wednesday night",
           "where": "Family Church Students · Lakeside",
           "detail": "Wednesday nights are where we hang out, worship together, and get into small groups. If you haven't been in a while, this is your week to come back, and bring a friend with you.",
           "action": "Come this Wednesday and bring a friend.",
+          "campus": "lakeside",
+          "service": "sun"
+        },
+        {
+          "name": "Student Christmas Party",
+          "when": "Wednesday, December 16, 2026 · 6:00–9:00 PM",
+          "where": "Family Church Students · Lakeside",
+          "detail": "The Student Christmas Party takes the place of our regular Wednesday midweek that night.",
+          "action": "Save Wednesday, December 16.",
+          "endDate": "2026-12-16",
           "campus": "lakeside",
           "service": "sun"
         }
