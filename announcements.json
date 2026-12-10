@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "December 7, 2026",
+  "updatedAt": "December 10, 2026",
   "prompts": [
     {
       "title": "Upcoming at Family Church Students",
@@ -31,6 +31,17 @@
           "detail": "The Student Christmas Party takes the place of our regular Wednesday midweek that night.",
           "action": "Save Wednesday, December 16.",
           "endDate": "2026-12-16",
+          "campus": "windermere",
+          "service": "sun"
+        },
+        {
+          "name": "Rock the Universe 2027",
+          "when": "Friday, January 22, 2027 · meet at 3:00 PM · registration closes Tuesday, December 15",
+          "where": "Meet at Family Church Windermere · Universal Studios Florida, then an overnight lock-in at Windermere",
+          "cost": "$130 per student",
+          "detail": "Rock the Universe is for 6th through 12th grade. The cost covers the concert and the overnight lock-in, and the bus leaves Windermere at 3:15 PM sharp. Pickup is Saturday, January 23 at 8:00 AM. Registration closes this Tuesday, and cancellations after December 15 are non-refundable.",
+          "action": "Register at ourfamily.church/event-detail?id=35905 before Tuesday, December 15.",
+          "endDate": "2026-12-15",
           "campus": "windermere",
           "service": "sun"
         },
