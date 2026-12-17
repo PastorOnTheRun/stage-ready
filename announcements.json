@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "December 14, 2026",
+  "updatedAt": "December 17, 2026",
   "prompts": [
     {
       "title": "Upcoming at Family Church Students",
@@ -19,31 +19,10 @@
           "name": "Join our BAND app",
           "when": "Ongoing · get the current ministry updates",
           "where": "BAND group: Family Students (WN)",
-          "detail": "BAND is where our student ministry shares announcements and keeps families connected across the week. Join at band.us/n/aaafbdF364s34. An admin approves each join request.",
-          "action": "Join Family Students (WN) on BAND at band.us/n/aaafbdF364s34.",
+          "detail": "BAND is where our student ministry shares announcements and keeps families connected across the week. Join at band.us/n/aaafbdF364s34 or with invite code YS5-FNX-4T. An admin approves each join request.",
+          "action": "Join Family Students (WN) on BAND at band.us/n/aaafbdF364s34 or with invite code YS5-FNX-4T.",
           "campus": "windermere",
           "service": "wed"
-        },
-        {
-          "name": "Student Christmas Party",
-          "when": "Wednesday, December 16, 2026 · 6:00–9:00 PM",
-          "where": "Family Church Students · Windermere",
-          "detail": "The Student Christmas Party takes the place of our regular Wednesday midweek that night.",
-          "action": "Save Wednesday, December 16.",
-          "endDate": "2026-12-16",
-          "campus": "windermere",
-          "service": "sun"
-        },
-        {
-          "name": "Rock the Universe 2027",
-          "when": "Friday, January 22, 2027 · meet at 3:00 PM · registration closes Tuesday, December 15",
-          "where": "Meet at Family Church Windermere · Universal Studios Florida, then an overnight lock-in at Windermere",
-          "cost": "$130 per student",
-          "detail": "Rock the Universe is for 6th through 12th grade. The cost covers the concert and the overnight lock-in, and the bus leaves Windermere at 3:15 PM sharp. Pickup is Saturday, January 23 at 8:00 AM. Registration closes this Tuesday, and cancellations after December 15 are non-refundable.",
-          "action": "Register at ourfamily.church/event-detail?id=35905 before Tuesday, December 15.",
-          "endDate": "2026-12-15",
-          "campus": "windermere",
-          "service": "sun"
         },
         {
           "name": "Wednesday Nights at Lakeside",
@@ -51,16 +30,6 @@
           "where": "Family Church Students · Lakeside",
           "detail": "Wednesday nights are where we hang out, worship together, and get into small groups. If you haven't been in a while, this is your week to come back, and bring a friend with you.",
           "action": "Come this Wednesday and bring a friend.",
-          "campus": "lakeside",
-          "service": "sun"
-        },
-        {
-          "name": "Student Christmas Party",
-          "when": "Wednesday, December 16, 2026 · 6:00–9:00 PM",
-          "where": "Family Church Students · Lakeside",
-          "detail": "The Student Christmas Party takes the place of our regular Wednesday midweek that night.",
-          "action": "Save Wednesday, December 16.",
-          "endDate": "2026-12-16",
           "campus": "lakeside",
           "service": "sun"
         }
