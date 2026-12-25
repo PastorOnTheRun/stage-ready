@@ -133,6 +133,7 @@
     "type": "notice",
     "title": "No Midweek This Wednesday",
     "message": "There is no student Midweek on Wednesday, Dec 30, for New Year's week and winter break. Enjoy the time together as a family, and Happy New Year! We'll be back on Wednesday, Jan 6.",
+    "showFrom": "2026-12-25",
     "showUntil": "2026-12-31"
   }
 ]

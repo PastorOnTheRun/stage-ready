@@ -23,7 +23,10 @@ function render(){
  // This week at home
  const isNotice=x=>x&&x.type==="notice";
  const noticeOn=x=>{
-  if(!isNotice(x)||!x.weekOf||x.weekOf>today)return false;
+  if(!isNotice(x)||!x.weekOf)return false;
+  if(x.campus&&!camOk(x.campus,cam))return false;
+  const from=x.showFrom||x.weekOf;
+  if(today<from)return false;
   return x.showUntil?today<=x.showUntil:today<addDays(x.weekOf,7);
  };
  const all=Array.isArray(D.home)?D.home:[];
